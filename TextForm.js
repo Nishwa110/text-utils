@@ -12,7 +12,7 @@ export default function TextForm(props) {
     console.log("on change");
     setText(event.target.value);
   }
-  const [text, setText] = useState("Enter Text here2"); 
+  const [text, setText] = useState(""); 
 
   return (
     <>
@@ -25,7 +25,7 @@ export default function TextForm(props) {
     </div>
     <div className="container my-2">
       <h1>Your test summary</h1>
-      <p>{text.split("").length} words and {text.length} characters</p>
+      <p>{text.split(" ").length} words and {text.length} characters</p>
     </div>
     </>
   )
